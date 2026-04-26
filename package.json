@@ -1,0 +1,6 @@
+{
+  "name": "pingback",
+  "version": "0.1.0",
+  "description": "Claude Code skills for Pingback — cron jobs and background tasks platform",
+  "keywords": ["pingback", "cron", "background-tasks", "claude-code", "skills"]
+}
